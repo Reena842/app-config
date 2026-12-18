@@ -1,1 +1,6 @@
-
+{
+  "database_url": "https://...",
+  "api_key": "AIzaSy...",
+  "app_id": "1:...",
+  "sender_id": "..."
+}

@@ -1,6 +1,6 @@
 {
-  "database_url": "https://...",
-  "api_key": "AIzaSy...",
-  "app_id": "1:...",
-  "sender_id": "..."
+  "database_url": "https://mack-bary-default-rtdb.firebaseio.com",
+  "api_key": "AIzaSyD5S2ns9ITrSlADlwiaFeo0tpLvrPLfwIk",
+  "app_id": "1:574696378650:android:eee2183bfbf3fc595f5ca3",
+  "sender_id": "574696378650"
 }
